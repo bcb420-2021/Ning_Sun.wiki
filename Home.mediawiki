@@ -1,9 +1,9 @@
 Hello World!
 This is where my BCB420 journal lives :)
 
-### Entries for Assignment One
+===Entries for Preparatory Material===
 
-#### Entry 1 - Account Set Up - Jan. 15
+====Entry 1 - Account Set Up - Jan. 15====
 
 Objective: Completing the account set up assignment
 
@@ -11,4 +11,6 @@ Actions: Requested for addition to repo on GitHub. Set up my student page and jo
 
 Comments: Windows set up unsuccessful, to be debugged.
 
-#### Entry 2
+====Entry 2====
+
+===Entries for Assignment One===
