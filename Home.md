@@ -1,7 +1,7 @@
 Hello World!
 This is where my BCB420 journal lives :)
 
-### Journals for Assignment One
+### Entries for Assignment One
 
 #### Entry 1 - Account Set Up - Jan. 15
 
